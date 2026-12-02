@@ -1,0 +1,1 @@
+# masaref-stop
